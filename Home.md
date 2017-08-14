@@ -1,5 +1,5 @@
 # Welcome to the ToggleLight wiki!
-## Installation
+## Set up as a linux service
 1. Copy "toggle_light" to "/etc/init.d/toggle_light"
 2. Assign read&write policies to the file: "sudo chmod 755 /etc/init.d/toggle_light"
 3. Start the script: "sudo /etc/init.d/toggle_light start"
